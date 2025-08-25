@@ -13,21 +13,22 @@ const modalClose = document.getElementById('modal-close');
 const projects = [
     {
         id: 1,
+        title: "Rebike – A Smart Old Bike Resale and Modified Platform",
+        description:"Rebike is a modern and user-friendly web-based platform where old bikes are given a second life. The system allows the owner to sell bikes directly while also empowering vendors to list, modify, and resell old bikes in a transparent and professional way. Each bike comes with detailed information, high-quality images, and reports, ensuring trust between buyers and sellers. Vendors can showcase their modified or refurbished bikes, reaching more customers easily. With its clean design and smooth experience, Rebike is not just a resale website – it’s a sustainable ecosystem where bikes find new journeys, riders find affordable rides, and vendors grow their business.",
+        technologies: ["Html, TailwindCSS, Javascript, Sveltekit, Firebase"],
+        image: "assets/Screenshot 2025-08-25 174022.png",
+        liveUrl: "https://rebike-five.vercel.app/",
+        codeUrl: "#"
+    },
+    {
+        id: 2,
         title: "GeeXConnect-A modern way to connect users with job opportunities.",
         description:"GeeXConnect is a job portal that connects users directly with HR representatives, making job hunting seamless and efficient. Users can explore vacancies, log in, and stay updated with the latest opportunities—all in a simple, user-friendly interface. Built with a responsive design, GeeXConnect ensures smooth accessibility on all devices.💰",
         technologies: ["Html, TailwindCSS, Javascript, Sveltekit"],
         image: "assets/geex.png",
         liveUrl: "https://geex-web-page-git-main-piyush-kumar-mauryas-projects-1209a822.vercel.app/",
         codeUrl: "#"
-    },
-    {
-        id: 2,
-        title: "Bob-Meijer Web Application",
-        description: "Bob Meijer is a sleek and modern frontend application built with SvelteKit, designed for high performance and seamless user interactions. It harnesses Svelte’s reactive framework to deliver a fast, lightweight, and intuitive experience. With optimized routing, responsive UI, and smooth state management, Bob Meijer ensures effortless navigation and dynamic content updates. Whether used for dashboards, content platforms, or interactive web apps, Bob Meijer provides a robust foundation for scalable and engaging web experiences.😊",
-        technologies: ["Html, TailwindCSs, Sveltekit"],
-        image: "assets/bob.png",
-        liveUrl: "https://bob-meijer-git-main-piyush-kumar-mauryas-projects-1209a822.vercel.app/",
-        codeUrl: "#"
+        
     },
     {
         id: 3,
