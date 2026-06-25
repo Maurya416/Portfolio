@@ -22,13 +22,12 @@ const projects = [
     },
     {
         id: 2,
-        title: "GeeXConnect-A modern way to connect users with job opportunities.",
-        description:"GeeXConnect is a job portal that connects users directly with HR representatives, making job hunting seamless and efficient. Users can explore vacancies, log in, and stay updated with the latest opportunities—all in a simple, user-friendly interface. Built with a responsive design, GeeXConnect ensures smooth accessibility on all devices.💰",
-        technologies: ["Html, TailwindCSS, Javascript, Sveltekit"],
-        image: "assets/geex.png",
-        liveUrl: "https://geex-web-page-git-main-piyush-kumar-mauryas-projects-1209a822.vercel.app/",
+        title: "Skin Mart — AI Powered Skincare E-Commerce Platform",
+        description: "Developed a full-stack skincare and healthcare e-commerce platform with a responsive, modern UI/UX.\n\n• Built secure JWT authentication and REST APIs for products, cart, orders, and admin management.\n• Implemented product image upload and dynamic rendering functionality within the application.\n• Deployed the complete application on Vercel, Render, and Railway with separate frontend, backend, and database hosting.",
+        technologies: ["React.js", "Node.js", "Express.js", "SQL", "Tailwind CSS", "FastAPI"],
+        image: "assets/skin.png",
+        liveUrl: "https://skin-mart-swart.vercel.app/",
         codeUrl: "#"
-        
     },
     {
         id: 3,
